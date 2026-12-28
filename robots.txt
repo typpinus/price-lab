@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://price.typplab.com/sitemap.xml
