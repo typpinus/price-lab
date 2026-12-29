@@ -1,0 +1,1002 @@
+{
+ "sources": {
+  "mr0302": [
+   "MacRumors, Mar 2, 2026",
+   "https://www.macrumors.com/2026/03/02/apple-trade-in-values-changed/"
+  ],
+  "mr0527": [
+   "MacRumors, May 27, 2026",
+   "https://www.macrumors.com/2026/05/27/apple-updates-trade-in-values-may-2026/"
+  ],
+  "mr0806": [
+   "MacRumors, Aug 6, 2026",
+   "https://www.macrumors.com/2026/08/06/apple-raises-trade-in-values/"
+  ],
+  "mr0915": [
+   "MacRumors, Sep 15, 2026",
+   "https://www.macrumors.com/2026/09/15/apple-cuts-iphone-trade-in-value/"
+  ],
+  "n50909": [
+   "9to5Mac, Sep 9, 2026",
+   "https://9to5mac.com/2026/09/09/apple-updates-trade-in-values-following-surprise-and-shine-event-lowers-iphone-payouts/"
+  ],
+  "n51112": [
+   "9to5Mac, Nov 12, 2026",
+   "https://9to5mac.com/2026/11/12/apple-adjusts-iphone-and-apple-watch-trade-in-values-adds-samsung-foldables/"
+  ],
+  "ref": [
+   "refurb.me, checked Dec 1, 2026",
+   "https://www.refurb.me/blog/apple-trade-in-value"
+  ],
+  "apple": [
+   "Apple US store",
+   "https://www.apple.com/shop"
+  ],
+  "tc": [
+   "TechCrunch, Sep 9, 2026",
+   "https://techcrunch.com/2026/09/09/there-are-new-shiny-iphones-so-apple-is-making-you-pay-more-for-older-models/"
+  ],
+  "n50625": [
+   "9to5Mac, Jun 25, 2026",
+   "https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad-more/"
+  ],
+  "scoop": [
+   "Apple Scoop, 2026 launches",
+   "https://applescoop.org/story/every-apple-product-launched-2026-list-release-dates-prices"
+  ],
+  "air": [
+   "Apple Newsroom, Mar 2026",
+   "https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-ipad-air-powered-by-m4/"
+  ],
+  "mo": [
+   "Macs Only, Oct 2026",
+   "https://macsonly.com/article/2026/apple-introduced-the-macbook-pro-with-proled-xdr-display"
+  ],
+  "w16": [
+   "Wikipedia, iPhone 16",
+   "https://en.wikipedia.org/wiki/IPhone_16"
+  ],
+  "w17": [
+   "Wikipedia, iPhone 17",
+   "https://en.wikipedia.org/wiki/IPhone_17"
+  ],
+  "wair": [
+   "Wikipedia, iPhone Air",
+   "https://en.wikipedia.org/wiki/IPhone_Air"
+  ],
+  "mw": [
+   "Macworld, Jun 2026",
+   "https://www.macworld.com/article/3176418/ugh-apples-price-hikes-are-brutal.html"
+  ]
+ },
+ "products": {
+  "iphone-13": {
+   "name": "iPhone 13",
+   "cfg": null,
+   "new": null,
+   "trade": [
+    [
+     "2026-03-02",
+     195,
+     "mr0302"
+    ],
+    [
+     "2026-08-06",
+     205,
+     "mr0806"
+    ],
+    [
+     "2026-09-09",
+     175,
+     "n50909"
+    ],
+    [
+     "2026-11-12",
+     180,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     180,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone 13, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "g5ymJNLURRI",
+     "iPhone 13 Review: Lowkey Great!",
+     "Marques Brownlee"
+    ]
+   ]
+  },
+  "iphone-14": {
+   "name": "iPhone 14",
+   "cfg": null,
+   "new": null,
+   "trade": [
+    [
+     "2026-03-02",
+     225,
+     "mr0302"
+    ],
+    [
+     "2026-08-06",
+     235,
+     "mr0806"
+    ],
+    [
+     "2026-09-09",
+     195,
+     "n50909"
+    ],
+    [
+     "2026-11-12",
+     195,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     195,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone 14, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "v94jRN2FhGo",
+     "iPhone 14 Review: Repackaging 101!",
+     "Marques Brownlee"
+    ]
+   ]
+  },
+  "iphone-15": {
+   "name": "iPhone 15",
+   "cfg": null,
+   "new": null,
+   "trade": [
+    [
+     "2026-03-02",
+     310,
+     "mr0302"
+    ],
+    [
+     "2026-08-05",
+     320,
+     "mr0806",
+     "Value in force before the August change; Apple’s exact change date was not reported"
+    ],
+    [
+     "2026-08-06",
+     335,
+     "mr0806"
+    ],
+    [
+     "2026-09-09",
+     305,
+     "n50909"
+    ],
+    [
+     "2026-11-12",
+     305,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     305,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone 15, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "0X0Jm8QValY",
+     "iPhone 15 Review: Welcome to the Club!",
+     "Marques Brownlee"
+    ]
+   ]
+  },
+  "iphone-16": {
+   "name": "iPhone 16",
+   "cfg": "128GB, bought without a carrier. The price includes the $30 Apple adds when no carrier is chosen.",
+   "new": [
+    [
+     "2024-09-20",
+     829,
+     "w16",
+     "$799 plus $30"
+    ],
+    [
+     "2025-09-09",
+     729,
+     "w16",
+     "$699 plus $30"
+    ],
+    [
+     "2026-09-09",
+     829,
+     "tc",
+     "$799 plus $30"
+    ],
+    [
+     "2026-12-27",
+     829,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": [
+    [
+     "2026-03-02",
+     435,
+     "mr0302"
+    ],
+    [
+     "2026-05-27",
+     460,
+     "mr0527"
+    ],
+    [
+     "2026-08-06",
+     480,
+     "mr0806"
+    ],
+    [
+     "2026-09-09",
+     430,
+     "n50909"
+    ],
+    [
+     "2026-11-12",
+     440,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     440,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone 16, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "t1tuiOyePOg",
+     "Reviewing the iPhone 16 | The Vergecast",
+     "The Verge"
+    ]
+   ]
+  },
+  "iphone-17": {
+   "name": "iPhone 17",
+   "cfg": "256GB, bought without a carrier. The price includes the $30 Apple adds when no carrier is chosen.",
+   "new": [
+    [
+     "2025-09-19",
+     829,
+     "w17",
+     "$799 plus $30"
+    ],
+    [
+     "2026-09-09",
+     929,
+     "tc",
+     "$899 plus $30"
+    ],
+    [
+     "2026-12-27",
+     929,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": [
+    [
+     "2026-09-09",
+     585,
+     "n50909",
+     "First value listed"
+    ],
+    [
+     "2026-11-12",
+     615,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     615,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone 17, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "rng_yUSwrgU",
+     "iPhone 17 Review: No Asterisks!",
+     "Marques Brownlee"
+    ],
+    [
+     "cw2pmKfHa7o",
+     "A BIG Update!!",
+     "Dave2D"
+    ]
+   ]
+  },
+  "iphone-17e": {
+   "name": "iPhone 17e",
+   "cfg": "256GB",
+   "new": [
+    [
+     "2026-03-11",
+     599,
+     "scoop"
+    ],
+    [
+     "2026-09-09",
+     699,
+     "tc"
+    ],
+    [
+     "2026-12-27",
+     699,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value yet. Apple’s trade-in list does not include the iPhone 17e (list checked Dec 1, 2026).",
+   "videos": [
+    [
+     "eSAXVtEoMBA",
+     "iPhone 17e Review - Apple’s “Neo” iPhone",
+     "Jaime Rivera"
+    ]
+   ]
+  },
+  "iphone-air": {
+   "name": "iPhone Air",
+   "cfg": "256GB",
+   "new": [
+    [
+     "2025-09-19",
+     999,
+     "wair"
+    ],
+    [
+     "2026-09-09",
+     1099,
+     "tc"
+    ],
+    [
+     "2026-12-27",
+     1099,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": [
+    [
+     "2026-09-09",
+     585,
+     "n50909",
+     "First value listed"
+    ],
+    [
+     "2026-11-12",
+     615,
+     "n51112"
+    ],
+    [
+     "2026-12-01",
+     615,
+     "ref",
+     "No change"
+    ]
+   ],
+   "tradeLabel": "Highest Apple Trade In value for an iPhone Air, US.",
+   "tradeNone": null,
+   "videos": [
+    [
+     "cw2pmKfHa7o",
+     "A BIG Update!!",
+     "Dave2D"
+    ]
+   ]
+  },
+  "iphone-18-pro": {
+   "name": "iPhone 18 Pro",
+   "cfg": "256GB",
+   "new": [
+    [
+     "2026-09-18",
+     1199,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     1199,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value yet. Apple’s trade-in list does not include the iPhone 18 Pro (list checked Dec 1, 2026).",
+   "videos": [
+    [
+     "jfjleOGWEo4",
+     "iPhone 18 Pro Review: Don’t Call It A Small Upgrade",
+     "Nikias Molina"
+    ]
+   ]
+  },
+  "iphone-18-pro-max": {
+   "name": "iPhone 18 Pro Max",
+   "cfg": "256GB",
+   "new": [
+    [
+     "2026-12-27",
+     1299,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value yet. Apple’s trade-in list does not include the iPhone 18 Pro Max (list checked Dec 1, 2026).",
+   "videos": [
+    [
+     "BcZ4D38N1Ik",
+     "iPhone 18 Pro Max - WOW!",
+     "TechDroider"
+    ]
+   ]
+  },
+  "iphone-duo": {
+   "name": "iPhone Duo",
+   "cfg": "256GB",
+   "new": [
+    [
+     "2026-10-23",
+     1999,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     1999,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value yet. Apple’s trade-in list does not include the iPhone Duo (list checked Dec 1, 2026).",
+   "videos": [
+    [
+     "8pCccpKjjos",
+     "iPhone Duo Review: 10,000 Folds Later...",
+     "Tim Pan"
+    ],
+    [
+     "Ywy6AwTF17w",
+     "IPhone Duo Review: The Good, the Bad & the Surprising",
+     "GregglesTV"
+    ]
+   ]
+  },
+  "ipad-mini": {
+   "name": "iPad mini",
+   "cfg": "Base model",
+   "new": [
+    [
+     "2026-11-06",
+     699,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     699,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad mini models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "PBBjiZYylD4",
+     "2026 iPad mini Review: ALMOST Perfect...",
+     "Stephen Robles"
+    ]
+   ]
+  },
+  "ipad-11-inch": {
+   "name": "iPad 11-inch",
+   "cfg": "Base model",
+   "new": [
+    [
+     "2025-03-12",
+     349,
+     "n50625",
+     "Price in force until June 2026"
+    ],
+    [
+     "2026-06-25",
+     449,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     449,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "KwBklBmhZcc",
+     "iPad 11 Review: Amazing iPad on a budget",
+     "Faiz Aly"
+    ]
+   ]
+  },
+  "ipad-air-11-inch": {
+   "name": "iPad Air 11-inch",
+   "cfg": "Base model, Wi-Fi",
+   "new": [
+    [
+     "2026-03-11",
+     599,
+     "air"
+    ],
+    [
+     "2026-06-25",
+     749,
+     "n50625",
+     ""
+    ],
+    [
+     "2026-12-27",
+     749,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad Air models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "59mdbRCApWo",
+     "iPad Air M4 Review: The Pro Killer You Didn’t Expect",
+     "My Next Tablet"
+    ]
+   ]
+  },
+  "ipad-air-13-inch": {
+   "name": "iPad Air 13-inch",
+   "cfg": "Base model, Wi-Fi",
+   "new": [
+    [
+     "2026-03-11",
+     799,
+     "air"
+    ],
+    [
+     "2026-06-25",
+     949,
+     "apple",
+     "June 25 increase; $949 confirmed on the buy page"
+    ],
+    [
+     "2026-12-27",
+     949,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad Air models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "59mdbRCApWo",
+     "iPad Air M4 Review: The Pro Killer You Didn’t Expect",
+     "My Next Tablet"
+    ]
+   ]
+  },
+  "ipad-pro-11-inch": {
+   "name": "iPad Pro 11-inch",
+   "cfg": "Base model, Wi-Fi",
+   "new": [
+    [
+     "2025-10-22",
+     999,
+     "n50625",
+     "Price in force until June 2026"
+    ],
+    [
+     "2026-06-25",
+     1199,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     1199,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "MSptts8lCi8",
+     "M5 iPad Pro Review - 6 Months Later",
+     "6 Months Later"
+    ]
+   ]
+  },
+  "ipad-pro-13-inch": {
+   "name": "iPad Pro 13-inch",
+   "cfg": "Base model, Wi-Fi",
+   "new": [
+    [
+     "2025-10-22",
+     1299,
+     "n50625",
+     "Price in force until June 2026"
+    ],
+    [
+     "2026-06-25",
+     1499,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     1499,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iPad Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "MSptts8lCi8",
+     "M5 iPad Pro Review - 6 Months Later",
+     "6 Months Later"
+    ]
+   ]
+  },
+  "macbook-air-13-inch": {
+   "name": "MacBook Air 13-inch",
+   "cfg": "Base model, M5",
+   "new": [
+    [
+     "2026-03-11",
+     1099,
+     "scoop"
+    ],
+    [
+     "2026-06-25",
+     1299,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     1299,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Air models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "Lok1B5vE5no",
+     "M5 MacBook Air - the truth two months later...",
+     "Byte Review"
+    ]
+   ]
+  },
+  "macbook-air-15-inch": {
+   "name": "MacBook Air 15-inch",
+   "cfg": "Base model, M5",
+   "new": [
+    [
+     "2026-03-11",
+     1299,
+     "n50625"
+    ],
+    [
+     "2026-06-25",
+     1499,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     1499,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Air models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "Lok1B5vE5no",
+     "M5 MacBook Air - the truth two months later...",
+     "Byte Review"
+    ]
+   ]
+  },
+  "macbook-neo-13-inch": {
+   "name": "MacBook Neo 13-inch",
+   "cfg": "Base model, 256GB",
+   "new": [
+    [
+     "2026-03-11",
+     599,
+     "scoop"
+    ],
+    [
+     "2026-06-25",
+     699,
+     "n50625"
+    ],
+    [
+     "2026-12-27",
+     699,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value yet. Apple’s trade-in list does not include the MacBook Neo 13-inch (list checked Dec 1, 2026).",
+   "videos": [
+    [
+     "iGeXGdYE7UE",
+     "Macbook Neo Review: Better than you Think!",
+     "Marques Brownlee"
+    ]
+   ]
+  },
+  "macbook-pro-14-inch": {
+   "name": "MacBook Pro 14-inch",
+   "cfg": "Base model, M6",
+   "new": [
+    [
+     "2026-11-06",
+     1999,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     1999,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "ZLWH-XoFgqc",
+     "M6 MacBook Pro Review: Boring, but Still the One to Get",
+     "Adam Talks Tech"
+    ]
+   ]
+  },
+  "macbook-pro-14-inch-mini-led": {
+   "name": "MacBook Pro 14-inch (mini-LED)",
+   "cfg": "Base model, M5 Pro",
+   "new": [
+    [
+     "2026-03-11",
+     2199,
+     "scoop"
+    ],
+    [
+     "2026-06-25",
+     2499,
+     "n50625"
+    ],
+    [
+     "2026-10-28",
+     2499,
+     "mo",
+     "No change"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "vIIVla2Fcd0",
+     "MacBook Pro 16 M5 Pro & Max: Which Should You Buy?",
+     "Just Josh"
+    ]
+   ]
+  },
+  "macbook-pro-16-inch-mini-led": {
+   "name": "MacBook Pro 16-inch (mini-LED)",
+   "cfg": "Base model, M5 Pro",
+   "new": [
+    [
+     "2026-03-11",
+     2699,
+     "mw"
+    ],
+    [
+     "2026-06-25",
+     2999,
+     "mw"
+    ],
+    [
+     "2026-12-27",
+     2999,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "vIIVla2Fcd0",
+     "MacBook Pro 16 M5 Pro & Max: Which Should You Buy?",
+     "Just Josh"
+    ]
+   ]
+  },
+  "macbook-pro-proled-xdr-14-inch": {
+   "name": "MacBook Pro PROLED XDR 14-inch",
+   "cfg": "Base model",
+   "new": [
+    [
+     "2026-10-28",
+     2899,
+     "mo",
+     "Price at pre-order"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "KmNuAXjenJ0",
+     "Apple MacBook PROLED Touchscreen Honest Review: This Display Changes Everything",
+     "PCMag"
+    ]
+   ]
+  },
+  "macbook-pro-proled-xdr-16-inch": {
+   "name": "MacBook Pro PROLED XDR 16-inch",
+   "cfg": "Base model",
+   "new": [
+    [
+     "2026-10-28",
+     3399,
+     "mo",
+     "Price at pre-order"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all MacBook Pro models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "KmNuAXjenJ0",
+     "Apple MacBook PROLED Touchscreen Honest Review: This Display Changes Everything",
+     "PCMag"
+    ]
+   ]
+  },
+  "imac-24-inch": {
+   "name": "iMac 24-inch",
+   "cfg": "Base model, M6",
+   "new": [
+    [
+     "2026-11-06",
+     1499,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     1499,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all iMac models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "Abu43cRQtR8",
+     "M6 iMac Review: Great Mac, but Get the 24GB",
+     "Adam Talks Tech"
+    ]
+   ]
+  },
+  "mac-mini": {
+   "name": "Mac mini",
+   "cfg": "Base model, M6",
+   "new": [
+    [
+     "2026-09-22",
+     899,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     899,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all Mac mini models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "SDNedaq9Lhk",
+     "M6 Mac mini Review: The Config I’d Buy",
+     "Adam Talks Tech"
+    ]
+   ]
+  },
+  "mac-studio": {
+   "name": "Mac Studio",
+   "cfg": "Base model, M5 Max",
+   "new": [
+    [
+     "2026-09-22",
+     2499,
+     "scoop"
+    ],
+    [
+     "2026-12-27",
+     2499,
+     "apple",
+     "Checked on the buy page"
+    ]
+   ],
+   "trade": null,
+   "tradeLabel": null,
+   "tradeNone": "No trade-in value for this model yet. Apple publishes one top figure for all Mac Studio models together, old and new, so it does not tell you what this one is worth.",
+   "videos": [
+    [
+     "a5DL1BEDroc",
+     "Apple’s Most Powerful Mac Ever Made: 2026 Mac Studio Review!",
+     "Andrew Marc David"
+    ]
+   ]
+  }
+ }
+}

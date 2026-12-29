@@ -32,5 +32,5 @@ jobs:
           fi
           mkdir "$RUNNER_TEMP/site"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/site"
-          rm -rf "$RUNNER_TEMP/site/.github"
+          rm -rf "$RUNNER_TEMP/site/.github" "$RUNNER_TEMP/site/tools"
           npx --yes wrangler@4 pages deploy "$RUNNER_TEMP/site" --project-name="$PROJECT" --branch=main
