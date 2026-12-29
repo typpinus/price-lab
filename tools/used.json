@@ -1,1 +1,15 @@
-{}
+{
+ "macbook-air-13-inch": {
+  "label": "M5, all configurations",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 912,
+    "low": 849,
+    "median": 900,
+    "sales": 28,
+    "to": "2026-12-28"
+   }
+  ]
+ }
+}
