@@ -39,7 +39,7 @@ def ok(title,c):
     return (all(m.lower() in w for m in c['must']) and not any((n in t) if ' ' in n else (n in w) for n in c['no'])
         and (not c['any'] or any(a in t for a in c['any'])) and c.get('phrase','') in t and not re.search(BAD,t))
 def ask(c,a,b,key):
-    q=urllib.parse.urlencode(dict(keyword=c['q'],startDate=a,endDate=b,itemCondition='used',singleUnitOnly='true',relevance='true',sort='lastSoldDescending',limit=50))
+    q=urllib.parse.urlencode(dict(keyword=c['q'],startDate=a,endDate=b,itemCondition='used',singleUnitOnly='true',relevance='true',sort='quantityAscending',limit=50))
     r=urllib.request.Request(f'{BASE}/v1/research/sold?{q}',headers={'Authorization':'Bearer '+key,'Accept':'application/json','User-Agent':'price-history-job/1.0'})
     for n in range(3):
         try: return json.load(urllib.request.urlopen(r,timeout=60))
@@ -72,12 +72,13 @@ def main():
     if not key: sys.exit('::error::COMPSNIPER_API_KEY is not set')
     args=sys.argv[1:]; end=D.date.fromisoformat(args.pop(0)) if args and re.match(r'\d{4}-',args[0]) else D.datetime.now(D.timezone.utc).date()-D.timedelta(1)
     a=(end-D.timedelta(DAYS-1)).isoformat(); b=end.isoformat(); data=json.load(open(OUT)) if os.path.exists(OUT) else {}
-    fail=0; got=0
+    fail=0; got=0; new={s:(p.get('new') or [[0,0]])[-1][1] for s,p in json.load(open(os.path.join(HERE,'data.json')))['products'].items()}
     for s in args or P:
         c=P[s]
         if a<c['rel']: print(f'{s}: window starts before release, skipped'); continue
         try: d=ask(c,a,b,key); n,x=summary(d.get('results') or [],c)
         except RuntimeError as e: fail+=1; print(f'::warning::{s}: {e}'); continue
+        if x and new.get(s) and 'configurations' not in c['label'] and x[0]>new[s]*1.05: print(f'::warning::{s}: median ${x[0]} is above the new price, not shown'); x=None
         got+=1; print(f'{s}: {n} sales'+(f', median ${x[0]}' if x else ', too few to show')); time.sleep(3.2)
         if not x: print('   ',*why(d.get('results') or [],c,d))
         if x:
