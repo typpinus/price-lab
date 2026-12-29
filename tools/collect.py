@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ask CompSniper once per product for used eBay US sales and keep only the summary in used.json.
 usage: collect.py [END_DATE] [slug ...]    key: COMPSNIPER_API_KEY
-One request per product (27 a run). Titles, links and sellers are never stored."""
+One request per product, plus up to four second pages for thin samples. Titles, links and sellers are never stored."""
 import os, sys, re, json, time, statistics as st, datetime as D, urllib.request, urllib.parse, urllib.error
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,'used.json')
 BASE=os.environ.get('COMPSNIPER_BASE','https://api.compsniper.com')
@@ -38,8 +38,9 @@ def ok(title,c):
     t=' '+title.lower()+' '; w=set(re.findall(r'[a-z0-9]+',re.sub(r'(\d)\s*(gb|tb)\b',r'\1\2',t)))
     return (all(m.lower() in w for m in c['must']) and not any((n in t) if ' ' in n else (n in w) for n in c['no'])
         and (not c['any'] or any(a in t for a in c['any'])) and c.get('phrase','') in t and not re.search(BAD,t))
-def ask(c,a,b,key):
-    q=urllib.parse.urlencode(dict(keyword=c['q'],startDate=a,endDate=b,itemCondition='used',singleUnitOnly='true',relevance='true',sort='quantityAscending',limit=50))
+EXTRA=[4]  # second pages allowed in one run: 27+4 requests, at most 93 in a month with three runs
+def ask(c,a,b,key,page=1):
+    q=urllib.parse.urlencode(dict(keyword=c['q'],startDate=a,endDate=b,itemCondition='used',singleUnitOnly='true',relevance='true',sort='quantityAscending',limit=50,page=page))
     r=urllib.request.Request(f'{BASE}/v1/research/sold?{q}',headers={'Authorization':'Bearer '+key,'Accept':'application/json','User-Agent':'price-history-job/1.0'})
     for n in range(3):
         try: return json.load(urllib.request.urlopen(r,timeout=60))
@@ -76,11 +77,14 @@ def main():
     for s in args or P:
         c=P[s]
         if a<c['rel']: print(f'{s}: window starts before release, skipped'); continue
-        try: d=ask(c,a,b,key); n,x=summary(d.get('results') or [],c)
+        try:
+            d=ask(c,a,b,key); rows=d.get('results') or []; n,x=summary(rows,c)
+            if not x and d.get('hasNextPage') and EXTRA[0]>0:
+                EXTRA[0]-=1; time.sleep(3.2); rows=rows+(ask(c,a,b,key,2).get('results') or []); n,x=summary(rows,c)
         except RuntimeError as e: fail+=1; print(f'::warning::{s}: {e}'); continue
         if x and new.get(s) and 'configurations' not in c['label'] and x[0]>new[s]*1.05: print(f'::warning::{s}: median ${x[0]} is above the new price, not shown'); x=None
         got+=1; print(f'{s}: {n} sales'+(f', median ${x[0]}' if x else ', too few to show')); time.sleep(3.2)
-        if not x: print('   ',*why(d.get('results') or [],c,d))
+        if not x: print('   ',*why(rows,c,d))
         if x:
             h=[r for r in data.get(s,{}).get('rows',[]) if r['to']!=b]+[{'from':a,'to':b,'median':x[0],'low':x[1],'high':x[2],'sales':n}]
             data[s]={'label':c['label'],'rows':sorted(h,key=lambda r:r['to'])}
