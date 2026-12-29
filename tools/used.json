@@ -1,13 +1,221 @@
 {
+ "ipad-11-inch": {
+  "label": "128GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 350,
+    "low": 317,
+    "median": 344,
+    "sales": 44,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "ipad-air-11-inch": {
+  "label": "128GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 550,
+    "low": 516,
+    "median": 529,
+    "sales": 22,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "ipad-air-13-inch": {
+  "label": "128GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 617,
+    "low": 590,
+    "median": 600,
+    "sales": 13,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "ipad-pro-11-inch": {
+  "label": "256GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 850,
+    "low": 800,
+    "median": 822,
+    "sales": 24,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "ipad-pro-13-inch": {
+  "label": "256GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 1000,
+    "low": 900,
+    "median": 950,
+    "sales": 17,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-13": {
+  "label": "128GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 220,
+    "low": 170,
+    "median": 202,
+    "sales": 26,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-14": {
+  "label": "128GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 241,
+    "low": 214,
+    "median": 225,
+    "sales": 20,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-15": {
+  "label": "128GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 340,
+    "low": 280,
+    "median": 315,
+    "sales": 13,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-17": {
+  "label": "256GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 671,
+    "low": 612,
+    "median": 635,
+    "sales": 10,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-17e": {
+  "label": "256GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 521,
+    "low": 468,
+    "median": 500,
+    "sales": 26,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-18-pro": {
+  "label": "256GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 1100,
+    "low": 1012,
+    "median": 1100,
+    "sales": 11,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-18-pro-max": {
+  "label": "256GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 1342,
+    "low": 1180,
+    "median": 1250,
+    "sales": 15,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "iphone-air": {
+  "label": "256GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 647,
+    "low": 575,
+    "median": 609,
+    "sales": 42,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "mac-mini": {
+  "label": "M6, all configurations",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 1092,
+    "low": 715,
+    "median": 833,
+    "sales": 12,
+    "to": "2026-12-28"
+   }
+  ]
+ },
  "macbook-air-13-inch": {
   "label": "M5, all configurations",
   "rows": [
    {
     "from": "2026-12-15",
-    "high": 912,
-    "low": 849,
+    "high": 928,
+    "low": 870,
     "median": 900,
-    "sales": 28,
+    "sales": 43,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "macbook-air-15-inch": {
+  "label": "M5, all configurations",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 1128,
+    "low": 990,
+    "median": 1042,
+    "sales": 38,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "macbook-neo-13-inch": {
+  "label": "256GB",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 530,
+    "low": 497,
+    "median": 520,
+    "sales": 47,
     "to": "2026-12-28"
    }
   ]
