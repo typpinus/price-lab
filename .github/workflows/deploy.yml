@@ -28,7 +28,7 @@ jobs:
       - name: Deploy
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$PROJECT" ]; then
-            echo "::warning::Cloudflare secrets are not set yet, so nothing was deployed."; exit 0
+            echo "::error::A Cloudflare secret is missing, so nothing was deployed."; exit 1
           fi
           mkdir "$RUNNER_TEMP/site"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/site"
