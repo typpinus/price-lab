@@ -103,6 +103,19 @@
    }
   ]
  },
+ "iphone-16": {
+  "label": "128GB, unlocked",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 445,
+    "low": 396,
+    "median": 425,
+    "sales": 13,
+    "to": "2026-12-28"
+   }
+  ]
+ },
  "iphone-17": {
   "label": "256GB, unlocked",
   "rows": [
@@ -216,6 +229,32 @@
     "low": 497,
     "median": 520,
     "sales": 47,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "macbook-pro-14-inch-mini-led": {
+  "label": "M5 Pro, all configurations",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 2009,
+    "low": 1725,
+    "median": 1841,
+    "sales": 12,
+    "to": "2026-12-28"
+   }
+  ]
+ },
+ "macbook-pro-16-inch-mini-led": {
+  "label": "M5 Pro, all configurations",
+  "rows": [
+   {
+    "from": "2026-12-15",
+    "high": 2200,
+    "low": 1962,
+    "median": 2165,
+    "sales": 14,
     "to": "2026-12-28"
    }
   ]
