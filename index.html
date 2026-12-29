@@ -9,14 +9,15 @@ main{max-width:1160px;margin:auto;padding:24px 18px 60px}
 .card{position:relative;background:#fff;border-radius:22px;padding:26px 26px 56px;box-shadow:0 6px 28px rgba(20,20,40,.08);color:#1d1d1f;text-decoration:none;display:block;transition:transform .2s}
 .card:hover,.card:focus-visible{transform:scale(1.06);z-index:1}.hero:hover,.hero:focus-visible{transform:scale(1.01)}
 .card:active{transform:scale(1.03)}.card:focus-visible,.hero:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
-.shot{display:block;width:100%;height:auto}.hero .hero-illus{width:480px;background:#fff;border-radius:22px;padding:14px;box-sizing:border-box}
+.shot{display:block;width:100%;height:auto}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding:40px}.hero .hero-illus{width:100%;background:#fff;border-radius:22px;padding:18px;box-sizing:border-box}.hero h1{line-height:1.08;font-size:46px}.hero .hero-price{font-size:26px;font-weight:700;color:#fff;margin:14px 0 6px}.hero-price small{font-size:15px;font-weight:400;color:#bcd9ff}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:22px;padding:28px 22px}.hero .hero-illus{order:-1}.hero h1{font-size:34px}}
 .tag{font-size:11px;font-weight:700;color:#0071e3}.detail{position:absolute;left:26px;bottom:22px;font-size:14px;color:#5c5c66}.hero .detail{position:static;color:#fff}
 p{line-height:1.6;color:#3a3a42}
 @media(max-width:760px){.hero{padding:36px 24px}.hero h1{font-size:36px}}
 @media(prefers-reduced-motion:reduce){.card,.hero{transition:none}.card:hover,.card:focus-visible,.card:active,.hero:hover,.hero:focus-visible{transform:none}}
 </style></head><body>
 <nav><a class="navin" href="/"><img src="/assets/company-logo.png" width="38" height="38" alt=""><b>TYPP Price Lab</b></a></nav>
-<main><a class="hero" href="/product/macbook-pro-proled-xdr-16-inch/"><div class="tag">FEATURED · Released 2026-10</div><h1>MacBook Pro PROLED XDR 16-inch</h1><div class="hero-illus"><img class="shot" src="/assets/products/macbook-pro-proled-xdr-16-inch.webp" width="1200" height="750" alt=""></div><p>A standout recent release in our catalog. US official listed prices, pre-tax.</p><span class="detail" aria-hidden="true">Click for details</span></a>
+<main><a class="hero" href="/product/macbook-pro-proled-xdr-16-inch/"><div class="hero-text"><div class="tag">FEATURED · Released 2026-10</div><h1>MacBook Pro PROLED XDR <span style="white-space:nowrap">16-inch</span></h1><p class="hero-price">From $3,399 <small>US, pre-tax</small></p><p>A standout recent release in our catalog. US official listed prices, pre-tax.</p><span class="detail" aria-hidden="true">Click for details</span></div><div class="hero-illus"><img class="shot" src="/assets/products/macbook-pro-proled-xdr-16-inch.webp" width="1200" height="750" alt=""></div></a>
 <div class="grid">
 <a class="card" href="/product/macbook-pro-proled-xdr-16-inch/"><img class="shot" src="/assets/products/macbook-pro-proled-xdr-16-inch.webp" width="1200" height="750" alt="" loading="lazy"><div class="tag">Released 2026-10 · United States</div><h2>MacBook Pro PROLED XDR 16-inch</h2><p>From $3,399 (US, pre-tax)</p><span class="detail" aria-hidden="true">Click for details</span></a>
 <a class="card" href="/product/ipad-mini/"><img class="shot" src="/assets/products/ipad-mini.webp" width="1200" height="750" alt="" loading="lazy"><div class="tag">Released 2026-11 · United States</div><h2>iPad mini</h2><p>$699 (US, pre-tax)</p><span class="detail" aria-hidden="true">Click for details</span></a>
