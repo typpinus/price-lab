@@ -47,6 +47,14 @@ def ask(c,a,b,key):
             body=e.read(400).decode('utf8','replace')
             if e.code in(429,502,503) and 'quota' not in body and n<2: time.sleep(min(60,int(e.headers.get('Retry-After') or 20))); continue
             raise SystemExit(f'CompSniper answered {e.code}: {body}') if e.code in(401,403) or 'quota' in body else RuntimeError(f'{e.code}: {body}')
+def why(rows,c,d):
+    """counts only: where rows were lost"""
+    k=dict(rows=len(rows),total=d.get('sourceResultCount'),sold=(d.get('totals') or {}).get('totalSold'),noprice=0,must=0,no=0,any=0,bad=0)
+    for r in rows:
+        t=' '+(r.get('title') or '').lower()+' '; w=set(re.findall(r'[a-z0-9]+',re.sub(r'(\d)\s*(gb|tb)\b',r'\1\2',t)))
+        k['noprice']+=not r.get('soldPrice'); k['must']+=not all(m.lower() in w for m in c['must'])
+        k['no']+=any((n in t) if ' ' in n else (n in w) for n in c['no']); k['any']+=bool(c['any']) and not any(a in t for a in c['any']); k['bad']+=bool(re.search(BAD,t))
+    return k,sorted({type(r.get('soldPrice')).__name__+'/'+str(r.get('recordType'))+'/'+str(r.get('condition')) for r in rows})[:6],(d.get('warnings') or [])[:2]
 def summary(rows,c):
     v=[]
     for r in rows:
@@ -68,9 +76,10 @@ def main():
     for s in args or P:
         c=P[s]
         if a<c['rel']: print(f'{s}: window starts before release, skipped'); continue
-        try: n,x=summary(ask(c,a,b,key).get('results') or [],c)
+        try: d=ask(c,a,b,key); n,x=summary(d.get('results') or [],c)
         except RuntimeError as e: fail+=1; print(f'::warning::{s}: {e}'); continue
         got+=1; print(f'{s}: {n} sales'+(f', median ${x[0]}' if x else ', too few to show')); time.sleep(3.2)
+        if not x: print('   ',*why(d.get('results') or [],c,d))
         if x:
             h=[r for r in data.get(s,{}).get('rows',[]) if r['to']!=b]+[{'from':a,'to':b,'median':x[0],'low':x[1],'high':x[2],'sales':n}]
             data[s]={'label':c['label'],'rows':sorted(h,key=lambda r:r['to'])}
