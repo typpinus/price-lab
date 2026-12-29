@@ -59,7 +59,7 @@ def summary(rows,c):
     v=[]
     for r in rows:
         p=r.get('soldPrice')
-        if isinstance(p,dict): p=p.get('value')
+        if isinstance(p,dict): p=p.get('amount',p.get('value'))
         try: p=float(p)
         except (TypeError,ValueError): continue
         if p>0 and ok(r.get('title') or '',c): v.append(p)
