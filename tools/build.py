@@ -63,7 +63,7 @@ footer{color:#5c5c66;font-size:14px;margin-top:22px}
 FONT='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z" fill="#fff"/></svg>'
 def used(slug,p):
     u=U.get(slug)
-    if not u: return ''
+    if not u: return '<section class="box"><h2>Used price</h2><p class="sub">Not enough used sales to show a price yet. We need at least 10 matching sales on eBay US within two weeks.</p></section>'
     r=u['rows']; z=r[-1]; label=f'{p["name"]} median used price, {u["label"]}'; pts=[[x['to'],x['median']] for x in r]
     o=f'<section class="box"><h2>Used price</h2><p class="sub">{e(u["label"])}. Used condition, eBay US.</p><p class="big">{usd(z["median"])}</p><p class="sub">Median of {z["sales"]} sales, {full(z["from"])} to {full(z["to"])}. Half sold for {usd(z["low"])} to {usd(z["high"])}.</p>'
     if len(r)>1: o+=f'<div class="used">{chart(pts,700,label,"wide")}{chart(pts,340,label,"slim")}</div>'
